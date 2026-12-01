@@ -1,6 +1,6 @@
 # tailscale-tui
 
-Interface terminal temps réel pour piloter Tailscale sans retenir les commandes. Un seul script bash, rafraîchi toutes les 2 s, navigation à une touche.
+Interface terminal temps réel pour piloter Tailscale sans retenir les commandes. Passe d'un réseau (tailnet / compte) à un autre en une seule touche depuis l'onglet Réseaux. Un seul script bash, rafraîchi toutes les 2 s.
 
 ![Demo](screenshots/demo.png)
 
